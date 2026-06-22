@@ -1,20 +1,53 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# PhishGuard AI
 
-# Run and deploy your AI Studio app
+AI-powered phishing detection platform that analyzes URLs and screenshots using threat intelligence and AI models.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/d23a6d8c-01c5-471d-99f1-796a62f965c2
+- URL Phishing Detection
+- Screenshot Analysis
+- AI Risk Scoring
+- Threat Intelligence Integration
+- Scan History
+- Dashboard Analytics
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React + Vite
+- Node.js + Express
+- MongoDB
+- Google Gemini AI
 
+## Installation
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+cd backend
+npm install
+```
+
+## Run
+
+Frontend:
+
+```bash
+npm run dev
+```
+
+Backend:
+
+```bash
+cd backend
+npm run dev
+```
+
+## Environment Variables
+
+```env
+PORT=5000
+MONGODB_URI=
+GEMINI_API_KEY=
+JWT_SECRET=
+```
+
+Built for cybersecurity research, phishing detection, and threat analysis.
